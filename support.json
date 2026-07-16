@@ -1,0 +1,10 @@
+[
+  {
+    "customer": "Acme Ltd",
+    "ticket": "Payment failed"
+  },
+  {
+    "customer": "Acme Ltd",
+    "ticket": "API timeout"
+  }
+]
